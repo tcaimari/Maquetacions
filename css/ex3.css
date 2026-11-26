@@ -1,0 +1,118 @@
+html {
+  box-sizing: border-box;
+  font-size: 62.5%;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+:root {
+  --fosc: #1f2a36;
+  --blau: #2b4c7e;
+  --blau-clar: #c7e8f3;
+  --verd: #9bc53d;
+  --taronja: #ee964b;
+  --fons: #eef1f5;
+}
+
+body {
+  margin: 0;
+  font-size: 1.6rem;
+  line-height: 1.5;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--fons);
+  color: var(--fosc);
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0 0 8px;
+}
+
+.pagina {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px;
+  display: grid;
+  gap: 16px;
+}
+
+.pagina > * {
+  padding: 16px;
+  border-radius: 6px;
+}
+
+.capcalera {
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.logo {
+  background-color: var(--blau);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.menu {
+  background-color: var(--fosc);
+  padding: 8px 16px;
+  border-radius: 6px;
+}
+
+.menu ul {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  background-color: var(--verd);
+}
+
+.serveis {
+  padding: 0;
+  display: grid;
+  gap: 16px;
+}
+
+.servei {
+  background-color: var(--blau-clar);
+  padding: 16px;
+  border-radius: 6px;
+}
+
+.accio {
+  background-color: var(--taronja);
+}
+
+.peu {
+  background-color: var(--fosc);
+  color: white;
+}
+
+@media (min-width: 768px) {
+  .serveis {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
